@@ -1,0 +1,32 @@
+/* Skyline Courier — page chrome around the game canvas. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #0a1826;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid #1d4b63;
+  border-radius: 8px;
+  background: #7ec8f2;
+  cursor: crosshair;
+}
+
+#help {
+  color: #b9d4e2;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  margin: 10px 0 0;
+}
